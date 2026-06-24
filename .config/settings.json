@@ -1,0 +1,5 @@
+{
+    "llm_url":  "http://192.168.10.251:8700/v1",
+    "model_identifier":  "qwen3.6-27b-visiongent",
+    "api_key":  "sk-lm-Ew6L0jKR:DQOZaZicNAWCecC9uL6R"
+}
